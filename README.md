@@ -1,0 +1,2 @@
+# -Investment-optimisation-for-Grid--integrated-Solar-PV-system-in-Nigeria-using-OEMOF
+The executed OEMOF investment-optimisation notebook (with its outputs). The scenario results are reported in Oguka, A., Mopidevi, S., Pidikiti, T., Peddeeti, S., Oyinna, B. Grid-Integrated Solar Photovoltaic Systems for Energy Transition in Nigeria: A Techno-Economic Optimization Study. J. Vis. Exp. e76392, In-press (2026).
